@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/microsoft/AgentSchema/refs/heads/main/schemas/v1.0/ContainerAgent.yaml
+
+kind: hosted
+name: af-worfklow-agent-with-checkpoint-and-hitl
+description: |
+    A workflow agent built using the Microsoft Agent Framework that includes checkpointing and human-in-the-loop (HITL) capabilities.
+metadata:
+    authors:
+        - Microsoft
+    tags:
+        - Azure AI AgentServer
+        - Microsoft Agent Framework
+        - Human in the Loop
+protocols:
+    - protocol: responses
+      version: ""
+environment_variables:
+    - name: AZURE_OPENAI_ENDPOINT
+      value: ${AZURE_OPENAI_ENDPOINT}
+    - name: OPENAI_API_VERSION
+      value: 2025-03-01-preview
+    - name: AZURE_OPENAI_CHAT_DEPLOYMENT_NAME
+      value: gpt-4o
